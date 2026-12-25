@@ -1,0 +1,4 @@
+cds.db*
+covers/
+debug/
+__pycache__/
